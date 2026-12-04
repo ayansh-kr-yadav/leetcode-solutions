@@ -28,7 +28,7 @@ Solved: 26 (Easy: 7, Medium: 11, Hard: 7)
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-04 |
 | 2778 | [Sum of Squares of Special Elements ](2778-sum-of-squares-of-special-elements/) | Easy | 2026-12-04 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-04 |
+| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-04 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-04 |
 | 678 | [Valid Parenthesis String](678-valid-parenthesis-string/) | Medium | 2026-12-04 |
-| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-04 |
 <!-- LEETHUB:TABLE:END -->
