@@ -9,6 +9,7 @@ Solved: 25 (Easy: 7, Medium: 10, Hard: 7)
 | 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders/) | Medium | 2026-12-04 |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | 2026-12-04 |
 |  | [find-minimum-in-rotated-sorted-array](find-minimum-in-rotated-sorted-array/) | Unknown | 2026-12-04 |
+| 3884 | [First Matching Character From Both Ends](3884-first-matching-character-from-both-ends/) | Easy | 2026-12-04 |
 | 22 | [Generate Parentheses](22-generate-parentheses/) | Medium | 2026-12-04 |
 | 32 | [Longest Valid Parentheses](32-longest-valid-parentheses/) | Hard | 2026-12-04 |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium | 2026-12-04 |
@@ -29,5 +30,4 @@ Solved: 25 (Easy: 7, Medium: 10, Hard: 7)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-04 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-04 |
 | 678 | [Valid Parenthesis String](678-valid-parenthesis-string/) | Medium | 2026-12-04 |
-| 3884 | [First Matching Character From Both Ends](3884-first-matching-character-from-both-ends/) | Easy | 2026-12-04 |
 <!-- LEETHUB:TABLE:END -->
