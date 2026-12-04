@@ -1,7 +1,7 @@
 # leetcode-solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 25 (Easy: 7, Medium: 10, Hard: 7)
+Solved: 26 (Easy: 7, Medium: 11, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -30,4 +30,5 @@ Solved: 25 (Easy: 7, Medium: 10, Hard: 7)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-04 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-04 |
 | 678 | [Valid Parenthesis String](678-valid-parenthesis-string/) | Medium | 2026-12-04 |
+| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-04 |
 <!-- LEETHUB:TABLE:END -->
