@@ -1,10 +1,11 @@
 # leetcode-solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 2 (Easy: 0, Medium: 0, Hard: 0)
+Solved: 3 (Easy: 0, Medium: 0, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-|  | [kth-distinct-string-in-an-array](kth-distinct-string-in-an-array/) | Unknown | 2026-12-31 |
 |  | [find-center-of-star-graph](find-center-of-star-graph/) | Unknown | 2026-12-31 |
+|  | [kth-distinct-string-in-an-array](kth-distinct-string-in-an-array/) | Unknown | 2026-12-31 |
+|  | [maximum-profit-from-valid-topological-order-in-dag](maximum-profit-from-valid-topological-order-in-dag/) | Unknown | 2026-12-31 |
 <!-- LEETHUB:TABLE:END -->
