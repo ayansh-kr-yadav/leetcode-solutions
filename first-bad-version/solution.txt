@@ -1,0 +1,13 @@
+
+            if (isBadVersion(mid)) {
+                ans = mid;        // mid could be the first bad version
+            int mid = low + (high - low) / 2;
+        while (low <= high) {
+
+        int ans = n;
+        int low = 1, high = n;
+    public int firstBadVersion(int n) {
+public class Solution extends VersionControl {
+
+      boolean isBadVersion(int version); */
+/* The isBadVersion API is defined in the parent class VersionControl.
