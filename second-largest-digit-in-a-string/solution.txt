@@ -1,14 +1,9 @@
-                if(ch-'0'> largest ){
-                    second_largest=largest;
                 } else if(ch-'0'> second_largest && ch-'0'< largest){
-                    largest=ch-'0';
-            if(ch >='0' && ch<='9'){
-        for(char ch: s){
                 }
                     second_largest=ch-'0';
-        int second_largest=-1;
-        int largest=-1;
-    int secondHighest(string s) {
             }
         }
         return second_largest;
+
+        }   
+};
